@@ -1,1 +1,13 @@
-# Pix Guard
+# PixGuard
+
+## Sobre o projeto
+O PixGuard é um sistemamelhorar a segurança das transações realizadas via Pix, oferecendo uma camada adicional de proteção entre a validação e a conclusão de uma transação. A proposta do PixGuard é garantir que uma transação só seja concluída quando o usuário passar por uma verificação multifatorial (MFA) de forma segura.
+
+O produto funciona como um intermediário entre o momento em que o usuário inicia a transação e a conclusão da mesma, forçando a realização de autenticações adicionais para aumentar a confiabilidade do processo. Essas autenticações podem incluir a verificação em um local seguro e a realização de gestos seguros, que podem ser definidos pelo próprio usuário.
+
+## Integrantes do Grupo
+
+- **Lucas Sombra do Nascimento**
+- **Nathalia Saori Shimokawa**
+- **Pedro Henrique L K Costa**
+- **Rafael Augusto F Assembleia**
