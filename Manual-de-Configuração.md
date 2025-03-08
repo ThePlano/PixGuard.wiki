@@ -1,4 +1,4 @@
-# Manual de Configuração (1.0.0)
+# Manual de Configuração (1.1.0)
 
 ***
 
@@ -13,7 +13,13 @@
 6. **Artefatos de build** (arquivos gerados após o processo de build, (exemplo: .jar, .exe, .bin, .elf)).<br>
 
 ## Diretrizes para Identificação dos IC's do Projeto
+**Produto**:
 
+1. **Abas**: Cada projeto possui uma aba correspondente ao conteúdo solicitado na entrega das matérias. Por exemplo: na "Entrega 3 - Planejamento de Projetos", haverá a página "Planejamento de Projetos".
+2. **Conteúdo**: Dentro de cada aba, encontram-se os conteúdos solicitados, de acordo com a descrição da atividade correspondente à entrega.
+
+
+**Código:**
 
 1. **Prefixo/Sufixo de Identificação**: Utilizar diretórios para inclusão de um certo tipo de arquivos (exemplo: docs/, src/, filesys/)<br>
 2. **Branches no Git**: Ultilizar nraches para desenvolvimento de novas features, correções ou melhorias, depois serão emrgeadas na branch principal (main) <br>
@@ -21,7 +27,16 @@
 
 ## Regras para Organização dos IC's no Repositório do Projeto
 
-**Estrutura de Pastas:**
+**Estrutura de Pastas do Produto:**
+
+No próprio repositório do projeto na aba wiki, cade página será referente a cada entrega solicitada nas matérias de Engenharia de Software e Gestão de Projetos
+
+- [Home](https://github.com/ThePlano/PixGuard/wiki): Introdução ao nosso projeto 
+- [Canvas](https://github.com/ThePlano/PixGuard/wiki/Canvas) : Entrega 1 - CANVAS de Projeto - Data: 20 fev. 2025
+- [Manual de Configuração](https://github.com/ThePlano/PixGuard/wiki/Manual-de-Configura%C3%A7%C3%A3o): Entrega 2 - Plano de Gestão de Configuração de Software - GCS - Data: 7 abr. 2025
+- [Planejamento de Projetos](https://github.com/ThePlano/PixGuard/wiki/Planejamento-de-Projetos): Entrega 3 - Planejamento de Projeto - Data: 7 abr. 2025
+
+**Estrutura de Pastas do Projeto (Código):**
 
 - `src/` - Contém o código-fonte do projeto.
 - `docs/` - Contém a documentação do projeto.
@@ -38,7 +53,7 @@
 2. Pull requests podem ser feitos a qualquer momento para compartilhar um código, porém caso ele seja integrado na branch principal, ou deprecado ele deve ser removido para manter a árvore de alterações limpas.
 3. Merge requests podem ser aprovados apenas após a conclusão de um pipeline e revisado por um desenvolvedor especialista
 
-**Versionamento Documental**: Adotar a convenção de versionamento semântico (major.minor.patch), onde:
+**Versionamento Documental**: Adotar a convenção de versionamento semântico (major.minor.patch) ao lado do subheader da página, onde:
 
 - Major: Indicado para remodelações completas ou parciais de um texto, incluindo correções significativas no fluxo ou estrutura.
 - Minor: Utilizado para ajustes menores ou para incrementar o fluxo principal do documento.
