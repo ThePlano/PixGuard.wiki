@@ -1,5 +1,10 @@
 # PixGuard
 
+<a href="https://raw.githubusercontent.com/ThePlano/PixGuard/main/Logo.png">
+  <img src="https://raw.githubusercontent.com/ThePlano/PixGuard/main/Logo.png" width="800"/>
+</a>
+
+
 ## Sobre o projeto
 O PixGuard é um sistemamelhorar a segurança das transações realizadas via Pix, oferecendo uma camada adicional de proteção entre a validação e a conclusão de uma transação. A proposta do PixGuard é garantir que uma transação só seja concluída quando o usuário passar por uma verificação multifatorial (MFA) de forma segura.
 
