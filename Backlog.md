@@ -54,9 +54,21 @@
    - **Então**: o sistema retornará uma mensagem informando que a localização segura não esta disponível, solicitando para verificar o GPS no dispositivo 
 
 
-*(Detalhes ainda não fornecidos para esta HU)*
+### HU04: Como uma instituição financeira, quero bloquear uma transação pix 
 
-### HU04: *(Detalhes ainda não fornecidos)*
+#### Cenário Principal
+- **Dado**: que o cliente está logado como correntista 
+- **Quando**: o cliente tiver digitado a senha para realizar uma transação pix e o sistema PixGuard já tiver sido acionado e a localização for segura e gesto seguro 
+- **Então**: então o sistema deve realizar a transação normalmente
+---
+
+#### Exceções
+
+1. ** localização não segura **:
+- **Dado**: que o cliente está logado como correntista 
+- **Quando**: o cliente tiver digitado a senha para realizar uma transação pix e o sistema PixGuard já tiver sido acionado e a localização não for segura ou o gesto seguro não for considerado fraudulento 
+- **Então**: então o sistema não deve realizar a transação e será retornado uma mensagem de indisponibilidade 
+
 
 ### HU05: *(Detalhes ainda não fornecidos)*
 
