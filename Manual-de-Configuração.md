@@ -1,4 +1,4 @@
-# Manual de Configuração (1.1.0)
+# Manual de Configuração (1.2.0)
 
 ***
 
@@ -35,6 +35,7 @@ No próprio repositório do projeto na aba wiki, cade página será referente a 
 - [Canvas](https://github.com/ThePlano/PixGuard/wiki/Canvas) : Entrega 1 - CANVAS de Projeto - Data: 20 fev. 2025
 - [Manual de Configuração](https://github.com/ThePlano/PixGuard/wiki/Manual-de-Configura%C3%A7%C3%A3o): Entrega 2 - Plano de Gestão de Configuração de Software - GCS - Data: 7 abr. 2025
 - [Planejamento de Projetos](https://github.com/ThePlano/PixGuard/wiki/Planejamento-de-Projetos): Entrega 3 - Planejamento de Projeto - Data: 7 abr. 2025
+- [Modelagem de Software Orientada a Serviços](https://github.com/ThePlano/PixGuard/wiki/Modelagem-de-Software-Orientada-a-Servi%C3%A7os): Entrega 4 - Engenharia de Software Orientada a Serviços - Fase de Modelagem - Data: 21 mar. 2025
 
 **Estrutura de Pastas do Projeto (Código):**
 
