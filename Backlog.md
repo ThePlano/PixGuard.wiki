@@ -1,5 +1,3 @@
-# Requisitos Funcionais (RF)
-
 
 ### HU01: Como cliente correntista, quero entrar na sessão de cadastro de gestos personalizável
 
@@ -13,18 +11,30 @@
 
 ### HU02: Como cliente correntista, quero cadastrar um gesto personalizável
 
+#### Cenário Principal
 - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
-- **Quando**: Ao estar dentro da sessão de gestos personalizáveis e depois de ter clicado em cadastrar  
-- **Então**: A câmera do usuário abrirá e terá um tempo para gravar seu gesto, sendo repetido duas vezes e assim será gravado no sistema  
-- **Exceções**:
-  1. Caso o cliente esteja logado como correntista e com um dispositivo móvel com câmera:
-      - Se gravar gestos diferentes, será apresentada uma mensagem informando que houve gestos diferentes, e o sistema retornará para o ambiente de gravação.
-  2. Caso esteja em um ambiente de pouca iluminação e o sistema não reconheça o gesto:
-      - Será apresentada uma informação dizendo que há pouca luz no ambiente, e o sistema retornará para o ambiente de gravação.
-  3. Caso o gesto gravado não tenha o rosto ou não esteja gravado no enquadramento demonstrado na tela:
-      - O sistema retornará uma informação dizendo para reenquadrar o rosto no modelo na tela e será necessário gravar novamente o gesto.
+- **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter clicado em "cadastrar"  
+- **Então**: a câmera do usuário abrirá, haverá um tempo para gravar seu gesto (repetido duas vezes), e será gravado no sistema  
 
 ---
+
+#### Exceções
+
+1. **Gestos Diferentes**:
+   - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
+   - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "cadastrar", e a câmera do usuário gravar dois gestos diferentes  
+   - **Então**: o sistema retornará uma mensagem informando que os gestos são diferentes e voltará para o ambiente de gravação  
+
+2. **Ambiente com Pouca Luz**:
+   - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
+   - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "cadastrar", e a câmera identificar um ambiente com pouca luz  
+   - **Então**: o sistema retornará uma mensagem informando sobre a baixa iluminação e voltará para o ambiente de gravação  
+
+3. **Rosto Fora de Enquadramento**:
+   - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
+   - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "cadastrar", e a câmera gravar sem detectar o rosto ou sem estar dentro do círculo indicado  
+   - **Então**: o sistema retornará uma mensagem orientando a reenquadrar o rosto e voltará para o ambiente de gravação  
+
 
 
 ### HU03: Como cliente correntista, quero entrar na sessão de cadastro de localização segura
