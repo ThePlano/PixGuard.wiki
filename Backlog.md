@@ -58,7 +58,7 @@
 
 #### Cenário Principal
 - **Dado**: que o cliente está logado como correntista 
-- **Quando**: o cliente tiver digitado a senha para realizar uma transação pix e o sistema PixGuard já tiver sido acionado e a localização for segura e gesto seguro 
+- **Quando**: o cliente tiver digitado a senha para realizar uma transação pix e o sistema PixGuard já tiver sido acionado e a localização for segura e gesto for considerado seguro 
 - **Então**: então o sistema deve realizar a transação normalmente
 ---
 
