@@ -37,7 +37,22 @@
 
 
 
-### HU03: Como cliente correntista, quero entrar na sessão de cadastro de localização segura
+### HU03: Como cliente correntista, quero cadastrar uma localização segura
+
+#### Cenário Principal
+- **Dado**: que o cliente está logado como correntista e com um dispositivo com GPS
+- **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter clicado em "cadastrar localização segura"  
+- **Então**: o usuário será levado a sessão, na qual será aberto um mapa da localização mostrando sua posição atual e podendo clicar no mapa para definir um local seguro, a partir de um ponto e um raio em quilômetros definido pelo ponto.
+
+---
+
+#### Exceções
+
+1. **Dispositivo sem GPS**:
+   - **Dado**: que o cliente está logado como correntista e com um dispositivo sem GPS ou desligado   
+   - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "cadastrar localização segura"
+   - **Então**: o sistema retornará uma mensagem informando que a localização segura não esta disponível, solicitando para verificar o GPS no dispositivo 
+
 
 *(Detalhes ainda não fornecidos para esta HU)*
 
