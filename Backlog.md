@@ -82,3 +82,10 @@
    - **Então**: o sistema não deve realizar a transação e será exibida uma mensagem de erro  
 
 ---
+| **ID**  | **História**                                                                                | **Prioridade** |
+|---------|---------------------------------------------------------------------------------------------|----------------|
+| HU01    | Como cliente correntista, quero entrar na sessão de cadastro de gestos personalizáveis      | Alta           |
+| HU02    | Como cliente correntista, quero cadastrar um gesto personalizável                          | Alta           |
+| HU03    | Como cliente correntista, quero cadastrar uma localização segura                           | Média          |
+| HU04    | Como instituição financeira, quero aceitar uma transação Pix                               | Alta           |
+
