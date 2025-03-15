@@ -41,8 +41,8 @@
 
 #### Cenário Principal
 - **Dado**: que o cliente está logado como correntista e com um dispositivo com GPS
-- **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter clicado em "cadastrar localização segura"  
-- **Então**: o usuário será levado a sessão, na qual será aberto um mapa da localização mostrando sua posição atual e podendo clicar no mapa para definir um local seguro, a partir de um ponto e um raio em quilômetros definido pelo ponto.
+- **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter criado um gesto personalizável e ter aceito adicionar uma localização e ter colocado uma localização valida no mapa, a partir de um ponto e um raio em quilômetros definido clicando
+- **Então**: o usuário será informado que a localização foi salva com sucesso 
 
 ---
 
@@ -50,8 +50,13 @@
 
 1. **Dispositivo sem GPS**:
    - **Dado**: que o cliente está logado como correntista e com um dispositivo sem GPS ou desligado   
-   - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "cadastrar localização segura"
+   - **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter criado um gesto personalizável e ter aceito adicionar uma localização 
    - **Então**: o sistema retornará uma mensagem informando que a localização segura não esta disponível, solicitando para verificar o GPS no dispositivo 
+
+2. **Negação de cadastro de localização **:
+   - **Dado**: que o cliente está logado como correntista e com um dispositivo sem GPS ou desligado   
+   - **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter criado um gesto personalizável e não ter aceito adicionar uma localização 
+   - **Então**: o usuário retornara para sessão anterior, finalizando o processo de cadastro de uma localização. 
 
 
 ### HU04: Como uma instituição financeira, quero bloquear uma transação pix 
