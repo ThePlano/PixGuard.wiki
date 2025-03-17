@@ -1,4 +1,4 @@
-# Manual de Configuração (1.2.0)
+# Manual de Configuração (1.0.0)
 
 ***
 
