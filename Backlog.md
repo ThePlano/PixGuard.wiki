@@ -1,42 +1,34 @@
-### HU01: Como cliente correntista, quero entrar na sessão de cadastro de gestos personalizáveis
-
-- **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
-- **Quando**: ao clicar na sessão de gestos personalizáveis  
-- **Então**: o cliente será levado para a sessão de gestos personalizáveis  
-- **Exceção**: 
-  - **Dado**: que o cliente está logado como correntista e sem um dispositivo móvel com câmera  
-  - **Quando**: ao clicar na sessão de gestos personalizáveis  
-  - **Então**: o cliente será levado para a sessão de gestos personalizáveis com uma mensagem na tela informando que a sessão não está disponível  
-
----
-
-### HU02: Como cliente correntista, quero cadastrar um gesto personalizável
+### HU01: Como cliente correntista, quero acessar e cadastrar um gesto personalizável
 
 #### Cenário Principal
-- **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
-- **Quando**: ao estar dentro da sessão de gestos personalizáveis e depois de ter clicado em "Cadastrar"  
-- **Então**: a câmera do usuário abrirá, haverá um tempo para gravar seu gesto (repetido duas vezes), e este será gravado no sistema  
+- **Dado**: que o cliente está logado como correntista e possui um dispositivo móvel com câmera  
+- **Quando**: ao clicar na sessão de gestos personalizáveis  
+- **Então**: o cliente será levado para a sessão de gestos personalizáveis  
+- **E**: ao clicar em "Cadastrar", a câmera do usuário abrirá, haverá um tempo para gravar seu gesto (repetido duas vezes), e este será gravado no sistema   
 
 #### Exceções
 
-1. **Gestos Diferentes**:
-   - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
+1. **Sem Dispositivo com Câmera**  
+   - **Dado**: que o cliente está logado como correntista e sem um dispositivo móvel com câmera  
+   - **Quando**: ao clicar na sessão de gestos personalizáveis  
+   - **Então**: o cliente será levado para a sessão de gestos personalizáveis com uma mensagem na tela informando que a sessão não está disponível   
+
+2. **Gestos Diferentes**  
+   - **Dado**: que o cliente está logado como correntista e possui um dispositivo móvel com câmera  
    - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "Cadastrar", e a câmera do usuário gravar dois gestos diferentes  
    - **Então**: o sistema retornará uma mensagem informando que os gestos são diferentes e voltará para o ambiente de gravação  
 
-2. **Ambiente com Pouca Luz**:
-   - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
+3. **Ambiente com Pouca Luz**  
+   - **Dado**: que o cliente está logado como correntista e possui um dispositivo móvel com câmera  
    - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "Cadastrar", e a câmera identificar um ambiente com pouca luz  
    - **Então**: o sistema retornará uma mensagem informando sobre a baixa iluminação e voltará para o ambiente de gravação  
 
-3. **Rosto Fora de Enquadramento**:
-   - **Dado**: que o cliente está logado como correntista e com um dispositivo móvel com câmera  
+4. **Rosto Fora de Enquadramento**  
+   - **Dado**: que o cliente está logado como correntista e possui um dispositivo móvel com câmera  
    - **Quando**: ao estar dentro da sessão de gestos personalizáveis, após clicar em "Cadastrar", e a câmera gravar sem detectar o rosto ou sem estar dentro do círculo indicado  
    - **Então**: o sistema retornará uma mensagem orientando a reenquadrar o rosto e voltará para o ambiente de gravação  
 
----
-
-### HU03: Como cliente correntista, quero cadastrar uma localização segura
+### HU02: Como cliente correntista, quero cadastrar uma localização segura
 
 #### Cenário Principal
 - **Dado**: que o cliente está logado como correntista e com um dispositivo com GPS  
@@ -57,7 +49,7 @@
 
 ---
 
-### HU04: Como uma instituição financeira, quero aceitar uma transação Pix
+### HU03: Como uma instituição financeira, quero aceitar uma transação Pix
 
 #### Cenário Principal
 - **Dado**: que o cliente está logado como correntista e cadastrado no PixGuard, com gesto cadastrado e localização considerada segura no momento da transação, ou localização não cadastrada e senha correta digitada  
@@ -82,10 +74,9 @@
    - **Então**: o sistema não deve realizar a transação e será exibida uma mensagem de erro  
 
 ---
-| **ID**  | **História**                                                                                | **Prioridade** |
-|---------|---------------------------------------------------------------------------------------------|----------------|
-| HU01    | Como cliente correntista, quero entrar na sessão de cadastro de gestos personalizáveis      | Alta           |
-| HU02    | Como cliente correntista, quero cadastrar um gesto personalizável                          | Alta           |
-| HU03    | Como cliente correntista, quero cadastrar uma localização segura                           | Média          |
-| HU04    | Como instituição financeira, quero aceitar uma transação Pix                               | Alta           |
+| **ID**  | **História**                                                        | **Prioridade** |
+|---------|----------------------------------------------------------------------|----------------|
+| HU01    | Como cliente correntista, quero acessar e cadastrar um gesto personalizável | Alta           |
+| HU02    | Como cliente correntista, quero cadastrar uma localização segura     | Média          |
+| HU03    | Como instituição financeira, quero aceitar uma transação Pix         | Alta           |
 
