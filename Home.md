@@ -15,5 +15,4 @@ O produto funciona como um intermediário entre o momento em que o usuário inic
 
 - **Lucas Sombra do Nascimento**
 - **Nathalia Saori Shimokawa**
-- **Pedro Henrique L K Costa**
 - **Rafael Augusto F Assembleia**
